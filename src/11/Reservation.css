@@ -1,0 +1,142 @@
+/* 전체 예약 카드 */
+.reservation-container {
+    width: 420px;
+    max-width: calc(100% - 40px);
+    margin: 70px auto;
+    padding: 35px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    border: 1px solid #e5e7eb;
+}
+
+/* 제목 */
+.reservation-container h2 {
+    text-align: center;
+    font-size: 28px;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+/* 설명 */
+.reservation-description {
+    text-align: center;
+    font-size: 15px;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+/* 입력 영역 */
+.reservation-container .form-group {
+    margin-bottom: 25px;
+}
+
+/* 라벨 */
+.reservation-container .form-group label {
+    display: block;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* 체크박스 영역 */
+.reservation-container .checkbox-label {
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background-color: #f8fafc;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    cursor: pointer;
+}
+
+/* 체크박스 */
+.reservation-container input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+/* 방문객 수 입력 */
+.reservation-container input[type="number"] {
+    width: 100%;
+    padding: 13px;
+    box-sizing: border-box;
+    border: 2px solid #dbeafe;
+    border-radius: 10px;
+    font-size: 17px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* 숫자 입력창 클릭 */
+.reservation-container input[type="number"]:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* 예약 정보 확인 */
+.reservation-summary {
+    background-color: #eff6ff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+/* 예약 정보 제목 */
+.reservation-summary h3 {
+    font-size: 18px;
+    color: #1d4ed8;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* 예약 정보 내용 */
+.reservation-summary p {
+    font-size: 15px;
+    color: #475569;
+    margin: 10px 0;
+}
+
+/* 예약 정보 강조 */
+.reservation-summary strong {
+    color: #1e40af;
+}
+
+/* 예약 버튼 */
+.reservation-container button {
+    width: 100%;
+    padding: 15px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* 버튼에 마우스 올렸을 때 */
+.reservation-container button:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.25);
+}
+
+/* 버튼 클릭 */
+.reservation-container button:active {
+    transform: translateY(0);
+}
+
+/* 모바일 화면 */
+@media (max-width: 480px) {
+    .reservation-container {
+        margin: 20px auto;
+        padding: 20px;
+    }
+}

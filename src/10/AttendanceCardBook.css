@@ -1,0 +1,98 @@
+/* 전체 출석부 */
+.attendance-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* 제목 */
+.attendance-container h2 {
+    text-align: center;
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* 학생 수 */
+.student-count {
+    text-align: center;
+    color: #777;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* 학생 목록 */
+.student-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* 학생 카드 */
+.student-list .student-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 18px;
+    margin-bottom: 15px;
+    background-color: #f8f9fa;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+/* 마우스 올렸을 때 */
+.student-list .student-card:hover {
+    background-color: #e3f2fd;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 프로필 사진 */
+.student-avatar {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #dbeafe;
+}
+
+/* 학생 정보 */
+.student-info {
+    text-align: left;
+}
+
+/* 학생 이름 */
+.student-info h3 {
+    margin: 0 0 8px;
+    font-size: 20px;
+    color: #222;
+}
+
+/* 학년 및 전공 */
+.student-info p {
+    margin: 4px 0;
+    font-size: 15px;
+    color: #666;
+}
+
+/* 모바일 화면 */
+@media (max-width: 480px) {
+    .attendance-container {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .student-list .student-card {
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .student-avatar {
+        width: 60px;
+        height: 60px;
+    }
+}

@@ -1,0 +1,78 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f1f5f9;
+    font-family: Arial, sans-serif;
+}
+
+.calculator-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.calculator-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.calculator-card h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.calculator-card fieldset {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.calculator-card legend {
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+    padding: 0 5px;
+}
+
+.calculator-card input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+}
+
+.calculator-card input:focus {
+    border-color: #3b82f6;
+}
+
+.calculator-card .result {
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.calculator-card .boiling {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.calculator-card .normal {
+    background-color: #dbeafe;
+    color: #2563eb;
+}

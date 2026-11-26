@@ -1,0 +1,236 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.clock-page {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+            135deg,
+            #0f0c29,
+            #302b63,
+            #24243e
+    );
+
+    overflow: hidden;
+    position: relative;
+}
+
+/* 뒤에 빛나는 원 */
+
+.clock-page::before {
+    content: "";
+
+    position: absolute;
+
+    width: 450px;
+    height: 450px;
+
+    background: #7c3aed;
+
+    border-radius: 50%;
+
+    top: -150px;
+    left: -100px;
+
+    filter: blur(100px);
+
+    opacity: 0.7;
+}
+
+.clock-page::after {
+    content: "";
+
+    position: absolute;
+
+    width: 400px;
+    height: 400px;
+
+    background: #00c6ff;
+
+    border-radius: 50%;
+
+    bottom: -150px;
+    right: -100px;
+
+    filter: blur(100px);
+
+    opacity: 0.6;
+}
+
+/* 시계 카드 */
+
+.clock-card {
+    width: 600px;
+
+    padding: 50px 40px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    border-radius: 30px;
+
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+            0 20px 50px rgba(0, 0, 0, 0.4),
+            0 0 40px rgba(100, 100, 255, 0.3);
+
+    position: relative;
+
+    z-index: 10;
+
+    animation: cardMove 3s ease-in-out infinite alternate;
+}
+
+/* 카드 살짝 움직이기 */
+
+@keyframes cardMove {
+
+    from {
+        transform: translateY(0px);
+    }
+
+    to {
+        transform: translateY(-10px);
+    }
+
+}
+
+/* 로봇 */
+
+.clock-icon {
+    font-size: 70px;
+
+    margin-bottom: 15px;
+
+    animation: robotMove 2s infinite alternate;
+}
+
+@keyframes robotMove {
+
+    from {
+        transform: rotate(-5deg);
+    }
+
+    to {
+        transform: rotate(5deg);
+    }
+
+}
+
+/* 제목 */
+
+.clock-card h1 {
+    font-size: 42px;
+
+    color: white;
+
+    margin-bottom: 10px;
+
+    text-shadow:
+            0 0 10px #ffffff,
+            0 0 20px #7c3aed;
+
+    letter-spacing: 2px;
+}
+
+/* 영어 제목 */
+
+.sub-title {
+    color: #d8d8ff;
+
+    font-size: 17px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 35px;
+}
+
+/* 시간 박스 */
+
+.time-box {
+    padding: 25px;
+
+    background: rgba(0, 0, 0, 0.35);
+
+    border-radius: 20px;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    box-shadow:
+            inset 0 0 20px rgba(0, 0, 0, 0.3),
+            0 0 25px rgba(0, 198, 255, 0.3);
+
+    margin-bottom: 25px;
+}
+
+.time-label {
+    font-size: 13px;
+
+    letter-spacing: 5px;
+
+    color: #8be9fd;
+
+    margin-bottom: 10px;
+}
+
+/* 실제 시간 */
+
+.time-box h2 {
+    font-size: 55px;
+
+    color: #ffffff;
+
+    font-weight: bold;
+
+    letter-spacing: 5px;
+
+    text-shadow:
+            0 0 8px #00c6ff,
+            0 0 20px #00c6ff,
+            0 0 35px #7c3aed;
+}
+
+/* 날짜 */
+
+.date {
+    font-size: 18px;
+
+    color: #eeeeff;
+
+    letter-spacing: 1px;
+}
+
+/* 작은 화면 */
+
+@media screen and (max-width: 700px) {
+
+    .clock-card {
+        width: 90%;
+        padding: 40px 20px;
+    }
+
+    .clock-card h1 {
+        font-size: 30px;
+    }
+
+    .time-box h2 {
+        font-size: 38px;
+    }
+
+}

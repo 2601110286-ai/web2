@@ -1,0 +1,342 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 35px;
+}
+
+/* 상단 헤더 */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+    border-bottom: 1px solid #eee;
+    gap: 20px;
+}
+
+.logo {
+    color: #ff385c;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 0;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 8px 10px 8px 20px;
+    border: 1px solid #ddd;
+    border-radius: 40px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.search:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transform: translateY(-2px);
+}
+
+.search span {
+    font-size: 14px;
+    padding-right: 15px;
+    border-right: 1px solid #ddd;
+}
+
+.search span:last-of-type {
+    border: none;
+    color: #717171;
+}
+
+.search button {
+    background: #ff385c;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    font-size: 22px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.search button:hover {
+    background: #e31c5f;
+    transform: scale(1.1);
+}
+
+.header-right {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* 카테고리 */
+.category-bar {
+    display: flex;
+    gap: 35px;
+    padding: 25px 0;
+    overflow-x: auto;
+    border-bottom: 1px solid #eee;
+}
+
+.category-bar span {
+    white-space: nowrap;
+    color: #717171;
+    font-size: 14px;
+    cursor: pointer;
+    padding-bottom: 10px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.category-bar span:hover {
+    color: #ff385c;
+    transform: translateY(-4px);
+}
+
+/* 제목 */
+.section-title {
+    font-size: 25px;
+    margin: 30px 0 8px;
+}
+
+.section-subtitle {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* 숙소 카드 배치 */
+.Card-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px 22px;
+}
+
+/* 카드 애니메이션 */
+.Card {
+    min-width: 0;
+    border-radius: 16px;
+    padding: 8px;
+    cursor: pointer;
+    transition:
+            transform 0.35s ease,
+            box-shadow 0.35s ease;
+    animation: fadeUp 0.6s ease both;
+}
+
+.Card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.14);
+}
+
+/* 사진 */
+.Card-image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    height: 230px;
+}
+
+.Card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.Card:hover .Card-image img {
+    transform: scale(1.12);
+    filter: brightness(0.9);
+}
+
+/* 게스트 선호 표시 */
+.Card-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: white;
+    border-radius: 20px;
+    padding: 7px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* 하트 */
+.Card-heart {
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    color: white;
+    background: rgba(0,0,0,0.25);
+    border: none;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    font-size: 28px;
+    cursor: pointer;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.Card-heart:hover {
+    transform: scale(1.25);
+    color: #ff385c;
+}
+
+.Card-heart.liked {
+    color: #ff385c;
+    animation: heartPop 0.35s ease;
+}
+
+/* 카드 정보 */
+.Card-info {
+    padding: 12px 3px;
+}
+
+.Card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.Card-heading h3 {
+    font-size: 15px;
+    margin: 0;
+}
+
+.Card-heading span {
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.Card-info p {
+    color: #717171;
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+.Card-price {
+    margin-top: 12px !important;
+    color: #222 !important;
+}
+
+.Card-price strong {
+    font-size: 16px;
+}
+
+/* 등장 애니메이션 */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 하트 클릭 애니메이션 */
+@keyframes heartPop {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.4); }
+    100% { transform: scale(1); }
+}
+
+/* 카드가 순서대로 나타나는 효과 */
+.Card:nth-child(2) { animation-delay: 0.05s; }
+.Card:nth-child(3) { animation-delay: 0.1s; }
+.Card:nth-child(4) { animation-delay: 0.15s; }
+.Card:nth-child(5) { animation-delay: 0.2s; }
+.Card:nth-child(6) { animation-delay: 0.25s; }
+.Card:nth-child(7) { animation-delay: 0.3s; }
+.Card:nth-child(8) { animation-delay: 0.35s; }
+.Card:nth-child(9) { animation-delay: 0.4s; }
+.Card:nth-child(10) { animation-delay: 0.45s; }
+.Card:nth-child(11) { animation-delay: 0.5s; }
+.Card:nth-child(12) { animation-delay: 0.55s; }
+
+/* 푸터 */
+.footer {
+    text-align: center;
+    padding: 40px 0;
+    margin-top: 50px;
+    border-top: 1px solid #eee;
+    font-size: 13px;
+    color: #777;
+}
+
+/* 반응형 */
+@media (max-width: 1100px) {
+    .Card-list {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 800px) {
+    .Card-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .header-right {
+        display: none;
+    }
+}
+
+@media (max-width: 500px) {
+    .container {
+        padding: 0 18px;
+    }
+
+    .Card-list {
+        grid-template-columns: 1fr;
+    }
+
+    .header {
+        flex-direction: column;
+    }
+
+    .search {
+        gap: 5px;
+    }
+
+    .search span {
+        font-size: 11px;
+        padding-right: 5px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .Card {
+        animation: none;
+    }
+
+    .Card,
+    .Card-image img,
+    .Card-heart,
+    .search,
+    .logo,
+    .category-bar span {
+        transition: none;
+    }
+}

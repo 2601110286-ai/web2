@@ -1,0 +1,91 @@
+/* 전체 카드 */
+.fruit-container {
+    width: 400px;
+    max-width: calc(100% - 40px);
+    margin: 80px auto;
+    padding: 35px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    border: 1px solid #f0f0f0;
+}
+
+/* 제목 */
+.fruit-container h2 {
+    font-size: 28px;
+    color: #ff7043;
+    margin-bottom: 10px;
+}
+
+/* 설명 */
+.fruit-container p {
+    font-size: 15px;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+/* 폼 */
+.fruit-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* 라벨 */
+.fruit-container label {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+    font-size: 16px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* 선택창 */
+.fruit-container select {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    border: 2px solid #ffd5c2;
+    border-radius: 10px;
+    background-color: #fffaf7;
+    color: #333;
+    cursor: pointer;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* 선택창 클릭 시 */
+.fruit-container select:focus {
+    border-color: #ff7043;
+    box-shadow: 0 0 0 3px rgba(255, 112, 67, 0.15);
+}
+
+/* 제출 버튼 */
+.fruit-container button {
+    width: 100%;
+    padding: 14px;
+    background-color: #ff7043;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* 마우스를 올렸을 때 */
+.fruit-container button:hover {
+    background-color: #f4511e;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(244, 81, 30, 0.25);
+}
+
+/* 버튼 클릭 */
+.fruit-container button:active {
+    transform: translateY(0);
+}

@@ -1,0 +1,101 @@
+/*body {*/
+/*    margin: 0;*/
+/*    background: #f7eee3;*/
+/*    font-family: "Malgun Gothic", sans-serif;*/
+/*}*/
+
+/*.post-office {*/
+/*    width: 420px;*/
+/*    max-width: calc(100% - 32px);*/
+/*    margin: 80px auto;*/
+/*    background: #fffdf8;*/
+/*    border-radius: 15px;*/
+/*    overflow: hidden;*/
+/*    box-shadow: 0 10px 30px rgba(80, 50, 30, 0.15);*/
+/*}*/
+
+/*.post-header {*/
+/*    background: #b63838;*/
+/*    color: white;*/
+/*    text-align: center;*/
+/*    padding: 25px 15px;*/
+/*}*/
+
+/*.post-header h2 {*/
+/*    margin: 0;*/
+/*    font-size: 26px;*/
+/*}*/
+
+/*.post-header p {*/
+/*    margin-bottom: 0;*/
+/*    font-size: 13px;*/
+/*    color: #ffe2d8;*/
+/*}*/
+
+/*.post-content {*/
+/*    padding: 25px;*/
+/*}*/
+
+/*.post-content label {*/
+/*    display: block;*/
+/*    margin-bottom: 10px;*/
+/*    font-weight: bold;*/
+/*    color: #654535;*/
+/*}*/
+
+/*.post-content input {*/
+/*    box-sizing: border-box;*/
+/*    width: 100%;*/
+/*    padding: 13px;*/
+/*    border: 1px solid #d9bea2;*/
+/*    border-radius: 7px;*/
+/*    background: #fffaf3;*/
+/*    font-size: 15px;*/
+/*    outline: none;*/
+/*}*/
+
+/*.post-content input:focus {*/
+/*    border-color: #b63838;*/
+/*}*/
+
+/*.letter {*/
+/*    position: relative;*/
+/*    margin-top: 25px;*/
+/*    padding: 25px 20px;*/
+/*    min-height: 150px;*/
+/*    background: #fff6e6;*/
+/*    border: 2px dashed #d8b995;*/
+/*    border-radius: 8px;*/
+/*}*/
+
+/*.stamp {*/
+/*    position: absolute;*/
+/*    top: 12px;*/
+/*    right: 12px;*/
+/*    border: 2px solid #b63838;*/
+/*    padding: 5px;*/
+/*    font-size: 11px;*/
+/*    color: #b63838;*/
+/*    transform: rotate(8deg);*/
+/*}*/
+
+/*.letter h3 {*/
+/*    color: #a52f32;*/
+/*    font-size: 15px;*/
+/*    margin: 0 0 20px;*/
+/*}*/
+
+/*.letter p {*/
+/*    color: #5e4437;*/
+/*    line-height: 1.8;*/
+/*    overflow-wrap: anywhere;*/
+/*}*/
+
+/*.letter-footer {*/
+/*    margin-top: 30px;*/
+/*    padding-top: 10px;*/
+/*    border-top: 1px solid #dfc9ae;*/
+/*    text-align: right;*/
+/*    font-size: 11px;*/
+/*    color: #a48a73;*/
+/*}*/

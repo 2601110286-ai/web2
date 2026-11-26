@@ -1,0 +1,59 @@
+/* 전체 출석부 */
+.attendance-container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* 출석부 제목 */
+.attendance-container h2 {
+    color: #333;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+/* 학생 목록 */
+.student-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* 학생 이름 */
+.student-list li {
+    background-color: #f5f7fa;
+    margin-bottom: 12px;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #333;
+    border: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+}
+
+/* 마우스를 올렸을 때 */
+.student-list li:hover {
+    background-color: #e3f2fd;
+    color: #1976d2;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 마지막 학생 아래 여백 제거 */
+.student-list li:last-child {
+    margin-bottom: 0;
+}
+
+/* 모바일 화면 */
+@media (max-width: 480px) {
+    .attendance-container {
+        width: auto;
+        margin: 20px;
+        padding: 20px;
+    }
+}

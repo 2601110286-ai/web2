@@ -1,0 +1,14 @@
+.welcome-list {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 24px;
+
+    background: linear-gradient(135deg, #dbeafe, #f0f9ff, #ede9fe);
+
+    padding: 40px 20px;
+}
